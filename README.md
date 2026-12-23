@@ -165,7 +165,7 @@ Then replace this note with:
 - Add a reproducible database setup script.
 - Add automated data-quality checks and tests.
 - Add more dashboard pages for customer retention and product performance.
-- Add verified business findings after reviewing the actual notebook outputs and dashboard results.
+
 
 
 
