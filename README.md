@@ -1,7 +1,9 @@
 # Customer Shopping Behavior Analysis
 
 An end-to-end data analytics project exploring customer purchasing patterns, product performance, discounts, subscriptions, shipping preferences, and customer segments using **Python, PostgreSQL, and Power BI**.
+## Dashboard
 
+![Dashboard](Customer%20-%20Behavior%20-Analysis.png2.png)
 ## Project Overview
 
 This project analyzes a customer shopping behavior dataset to turn transactional and customer-level attributes into business-focused insights. The workflow covers data inspection and cleaning, feature engineering, exploratory data analysis, SQL-based business analysis, and dashboard reporting.
@@ -138,36 +140,5 @@ The notebook writes the prepared dataframe to a table named `customer` using SQL
 
 Open `dashboard/customer_behavior_dashboard.pbix` in Power BI Desktop. If the report prompts for a data source or credentials, configure the PostgreSQL connection for your own environment and refresh the data.
 
-## Dashboard
-
-The Power BI report is included as a `.pbix` file. To add a visual preview to this README, export a screenshot from Power BI Desktop and save it as:
-
-`images/dashboard_preview.png`
-
-Then replace this note with:
-
-```markdown
-![Customer Behavior Dashboard](images/dashboard_preview.png)
-```
-
-## Important Notes & Limitations
-
-- The CSV dataset was not included in the uploaded files; add it locally before running the notebook.
-- The notebook's original database password has been removed from this GitHub-ready copy. Configure your own credentials through environment variables.
-- The age groups are created using quartiles (`pd.qcut`), so group boundaries depend on the dataset.
-- Purchase-frequency labels are mapped to approximate day values for analysis.
-- The project analyzes purchase amounts; it does not calculate profit, margin, or net revenue.
-- Validate the SQL column names against the actual PostgreSQL table schema before execution. The notebook normalizes column names to lowercase and hyphenated names.
-
-## Future Improvements
-
-- Add a documented data dictionary and dataset source.
-- Add a reproducible database setup script.
-- Add automated data-quality checks and tests.
-- Add more dashboard pages for customer retention and product performance.
-
-
-
-
 Data Analytics | Python | SQL | PostgreSQL | Power BI
-![Dashboard](Customer%20-%20Behavior%20-Analysis.png2.png)
+
