@@ -170,4 +170,4 @@ Then replace this note with:
 
 
 Data Analytics | Python | SQL | PostgreSQL | Power BI
-![Dashboard](Customer%20-%20Behavior%20-Analysis.png)
+![Dashboard](Customer%20-%20Behavior%20-Analysis.png2.png)
