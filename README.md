@@ -167,12 +167,7 @@ Then replace this note with:
 - Add more dashboard pages for customer retention and product performance.
 - Add verified business findings after reviewing the actual notebook outputs and dashboard results.
 
-## Author
 
-**Anchal Pal**
 
 Data Analytics | Python | SQL | PostgreSQL | Power BI
 
----
-
-If you found this project useful, feel free to star the repository.
